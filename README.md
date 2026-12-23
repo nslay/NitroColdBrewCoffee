@@ -1,4 +1,5 @@
 Copyright © 2026 Nathan Lay
+
 This documentation is licensed under the Creative Commons Attribution 4.0 International License.
 
 <img src="examples/examplecoffee.jpg" alt="Example nitro coffee with foam head" style="width:500px;">
