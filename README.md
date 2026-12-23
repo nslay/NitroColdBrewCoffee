@@ -1,4 +1,4 @@
-Copyright © 2026 Nathan Lay
+Copyright © 2026 Nathan Lay (enslay@gmail.com)
 
 This documentation is licensed under the Creative Commons Attribution 4.0 International License.
 
