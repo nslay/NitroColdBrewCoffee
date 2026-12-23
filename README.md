@@ -81,6 +81,7 @@ I am not a fan of gas cartridges / chargers. They appear to be non-standard in c
 * iSi
 
 **DISCLAIMER**: I am not promoting, endorsing or disparaging these vendors. This is for informational purposes!
+
 **NOTE**: Do not _eye ball_ these chargers by photograph. They might _look_ like they can fit your kit but may not be completely the right size or thread size (or unthreaded even)!
 
 ### N2O Chargers
@@ -128,6 +129,7 @@ In my opinion, you should go for compressed gas cylinders over gas cartridges/ch
 * Arc3
 
 **DISCLAIMER**: I am not endorsing, promoting or disparaging any of these vendors. This is purely for informational purposes.
+
 **IMPORTANT**: You will want to ensure you buy "food-grade" nitrogen gas.
 
 I am sure there are a lot more places you can buy compressed gas for your nitro-cold brew coffee ambitions.
@@ -143,6 +145,7 @@ There are a variety of regulators you can buy and they all do the same thing. Ho
 * William's Brewing
 
 **DISCLAIMER**: I am not endorsing, promoting or disparaging any of these vendors. This is purely for informational purposes.
+
 **IMPORTANT**: Do not cheap out on these devices! A cheap-o device may be unsafe! Make sure you buy a regulator made by an established brand (e.g. taprite, cmbecker).
 
 You can usually usually find nitrogen regulators on home brew sites. Make sure they have CG580 fittings and are specialized for nitrogen! CG580 is apparently a standard fitting for nitrogen cylinders!
