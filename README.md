@@ -10,6 +10,7 @@ This documentation is licensed under the Creative Commons Attribution 4.0 Intern
 This is a guide detailing my personal exploration of home-made nitro-cold brew coffee. I may have looked in the wrong places, but a lot of this information about home brewing kits and experience for nitro-cold brew coffee just isn't easily found or accessible. I will tell you about cold brew coffew coffee and I will do my best to tell you both about purpose-built nitro-cold brew kits and about building your own nitro-cold brew kits with home brewing equipment.
 
 **DISCLAIMER**: I am new to both nitro-cold brew coffee and kegging! Verify everything I write! I appreciate feedback and criticism too! I do want to improve my own coffee!
+
 **DISCLAIMER**: Any company/brand, product and/or service I refer to is for informational purposes only. I am not endorsing, promoting or disparaging any company/brand, product or service in this little guide. This is **NOT** a review of products or services.
 
 # Cold Brew Coffee
@@ -160,6 +161,7 @@ You may need to choose a type of outlet for your regulator. This is the fastener
 I am only familiar with barbed outlets. The way it works is you buy beverage-grade gas tubing (aim for 50 PSI or higher) and hose clamps. You then patiently slip the tubing over the barbs and fasten the hose clamps somewhere in the middle of the barb to secure the tube to the barb (see note below). Do **NOT** make the hose clamps too tight as that can cause the barbed outlet's grooves to damage the delicate plastic hosing, potentially leading to a leak.
 
 **NOTE**: In my limited understanding, it is recommended that you fasten the hose in the middle of the barbed outlet. But I actually found that it leaks a little bit that way. So I moved the hose clamp up past the barb to the smoother part of the outlet and tightened there. I figured that would give a better seal and it did. It no longer slow leaks! Your experience may vary from mine!
+
 **NOTE**: Make sure to purchase the same diameter tubing for the barbed outlet on your regulator!
 
 ## Ball Lock Connectors
