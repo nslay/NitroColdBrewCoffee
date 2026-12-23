@@ -68,7 +68,7 @@ What I do not personally like about uKeg Nitro is that the keg is rated at 20 PS
 ### Royal Brew Nitro Cold Brew Coffee Maker
 Royal Brew prominently shows up in Internet searches for nitro cold brew coffee makers. Royal Brew appears to be an Amazon-only store and sells many purpose-built nitro cold brew coffee makers. These coffee makers are purpose-built kegs with faucet (and looks like stout spout) and charger-based regulators. In comparison to other purpose-built keg kits like uKeg Nitro, Royal Brew kits appear to be pre-assembled (and Royal Brew-branded) KegLand kegs and accessories. I could be wrong about KegLand but it does look like some of their products.
 
-What I do not persoanlly like about Royal Brew is that it appears to be Amazon-only and their kits are gas cartridge-based. I do not currently shop with Amazon so it makes it impossible for me to buy their products. As stated before, I will discuss gas chargers in their own section.
+What I do not personally like about Royal Brew is that it appears to be Amazon-only and their kits are gas cartridge-based. I do not currently shop with Amazon so it makes it impossible for me to buy their products. As stated before, I will discuss gas chargers in their own section.
 
 Again, I am not completely sure, but Royal Brew appears to be possibly using KegLand kegs and that opens up a lot of possiblities. That means you could possibly buy KegLand accessories to maintain your kit or replace the charger-based tap with a ball lock tap for providing your own nitrogen source. This is a major benefit to these kits in my opinion!
 
@@ -76,7 +76,7 @@ Again, I am not completely sure, but Royal Brew appears to be possibly using Keg
 While I've only listed 3 examples of purpose-built nitro-cold brew kits, there are more nitro-cold brew kits on the market! So you might resign yourself to buying one of those canned solutions! And that's perfectly fine! But also consider that these purpose-built nitro-cold brew kits can be expensive and/or non-standard. You can build your own home brewing kit with standardized interchangeable parts like you build your own PC with standardized interchangeable parts! And it just might be far more affordable to do that too! Keep reading if you're interested.
 
 ## Gas Cartridges / Chargers
-I am not a fan of gas cartridges / chargers. They appear to be non-standard in capacity and physical size. And they are relatively expensive! They may also not contain pure nitrogen. Whip cream dispensers often use N2O (which is laughing gas) and these can be mixed up with N2 chargers. The uKeg Nitro, for example, uses 16g N2O chargers. And there does not appear to be any alternative N2 chargers in that form factor! If you are using chargers, here some vendors of chargers I have found that sell all sorts of chargers in various quantities and physical sizes:
+I am not a fan of gas cartridges / chargers. They appear to be non-standard in capacity and physical size. And they are relatively expensive! They may also not contain pure nitrogen. Whip cream dispensers often use N2O (which is laughing gas) and these can be mixed up with N2 chargers. The uKeg Nitro, for example, uses 16g N2O chargers. And there does not appear to be any alternative N2 chargers in that form factor! If you are using chargers, here are some vendors of chargers I have found that sell all sorts of chargers in various quantities and physical sizes:
 
 * BestWhip
 * RedRock Gas
@@ -195,6 +195,7 @@ My limited understanding is that higher pressures are desirable because nitrogen
 
 #### Henry's Law
 If you don't like math, skip this subsection. We can try to use math to understand the recommendations. Namely, we want higher pressure and lower temperature. In chemistry, there is Henry's law which I admittedly learned about by discussing this with AI. Wikipedia provides some good information on Henry's law so please look there for more details! So we have Henry's soluability constant for a concentration H (mols/(m^3*Pa)). Thus the amount of gas dissolved into a liquid is given as:
+
 n = H\*p\*V
 
 where n is amount of nitrogen gas (mols), p is pressure (Pa) and V is volume of liquid (coffee, m^3). The value V is fixed for our keg, so only p changes. As p increases, so does n. So higher pressure leads to more dissolved nitrogen gas. 
