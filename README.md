@@ -97,22 +97,24 @@ If you don't like math, skip this subsection. Let's do a thought experiment. Let
 **NOTE**: When you buy nitrogen gas from a compressed gas company, you might have to buy the first cylinder from them (~$100?). So, there's an initial upfront cost. Subsequent nitrogen gas purchases will just be the cost of the gas (you simply exchange cylinders).
 
 Ideal Gas Law:
+
 p\*V = n\*k\_B\*N\_A\*T
 
-p - Pressure (Pa)
-V - Volume (m^3)
-n - is the amount of gas (mols)
-k\_B - Boltzmann constant (1.380649e-23 J/K)
-N\_A - Avogadro's constant (6.02214076e23 1/mol)
-T - Temperature (K)
+* p - Pressure (Pa)
+* V - Volume (m^3)
+* n - is the amount of gas (mols)
+* k\_B - Boltzmann constant (1.380649e-23 J/K)
+* N\_A - Avogadro's constant (6.02214076e23 1/mol)
+* T - Temperature (K)
 
 One of my full cylinders comes at 2000 PSI. But forget about the cylinder since we don't know its volume anyway! We know it's 20 cubic feet of gas at 1 atmosphere at room temperature (21C).
 
-V = 20 (ft^3) \* (0.3048 m/ft)^3 = 0.566337 m^3
-p = 1 atm = 101325 Pa = 101325 \* J/m^3 
-T = room temperature = 21C = 294.15K
+* V = 20 (ft^3) \* (0.3048 m/ft)^3 = 0.566337 m^3
+* p = 1 atm = 101325 Pa = 101325 \* J/m^3 
+* T = room temperature = 21C = 294.15K
 
 Amount of substance is then:
+
 n = p\*V/(k\_B\*N\_A\*T) = 23.46327 mol
 
 Nitrogen has an atomic mass of 14.007g/mol. Nitrogen gas is always paired (N2), so we get 28.014g/mol.
@@ -200,6 +202,7 @@ where n is amount of nitrogen gas (mols), p is pressure (Pa) and V is volume of 
 **NOTE**: This is the equilibrium absorbed nitrogen gas after an **UNKNOWN AMOUNT OF TIME**!
 
 What can be said of temperature? Once again, a perusal of Wikipedia leads to the Van 't Hoff Equation (which I've never heard of!). It's a differential equation of the form
+
 dlnH/(d(1/T)) = -ΔH/R
 
 where ΔH is an **unrelated** enthalpy constant, R is the gas constant, T is temperature (K) and H is the Henry's soluability constant for a concentration. Rearranging and integrating you get:
