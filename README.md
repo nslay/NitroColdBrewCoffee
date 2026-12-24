@@ -7,7 +7,7 @@ This documentation is licensed under the Creative Commons Attribution 4.0 Intern
 **NOTE**: The coffee in this picture is a little deceptive. The keg was almost empty allowing extra nitrogen to pour with the coffee and creating a large foamy head. In practice, it will more likely pour like a gently-poured stout beer which may have a smaller or no head. Or maybe I'm just doing it wrong! ¯\\\_(ツ)\_/¯
 
 # Introduction
-This is a guide detailing my personal exploration of home-made nitro-cold brew coffee. I may have looked in the wrong places, but a lot of this information about home brewing kits and experience for nitro-cold brew coffee just isn't easily found or accessible. I will tell you about cold brew coffew coffee and I will do my best to tell you both about purpose-built nitro-cold brew kits and about building your own nitro-cold brew kits with home brewing equipment.
+This is a guide detailing my personal exploration of home-made nitro-cold brew coffee. I may have looked in the wrong places, but a lot of this information about home brewing kits and experience for nitro-cold brew coffee just isn't easily found or accessible. I will tell you about cold brew coffee and I will do my best to tell you both about purpose-built nitro-cold brew kits and about building your own nitro-cold brew kits with home brewing equipment.
 
 **DISCLAIMER**: I am new to both nitro-cold brew coffee and kegging! Verify everything I write! I appreciate feedback and criticism too! I do want to improve my own coffee!
 
