@@ -56,7 +56,7 @@ Once again, I am not endorsing or promoting or disparaging or reviewing companie
 * Royal Brew Nitro Cold Brew Coffee Maker by Royal Brew
 
 ### NitroPress
-The NitroPress uses, what appears to be a whip cream dispenser, to infuse nitrogen into cold brew coffee. The idea is that you brew cold brew coffee, put it in the dispenser, shake it up, and then pour the coffee. It looks remarkably effective! Infusion is achieved through N2 gas cartridges, also called "chargers", or, very cleverly, compressed atmospheric air. I actually find the use of atmospheric air extremely clever! Atmospheric air is comprised of something like 78% nitrogen along with other gases like oxygen and argon. In a sense, atmospheric air is nitrogen! Although I've heard that oxygen can have an effect on the coffee flavor. I do not know as I've not tried or compared with NitroPress!
+The NitroPress uses, what appears to be, a whip cream dispenser to infuse nitrogen into cold brew coffee. The idea is that you brew cold brew coffee, put it in the dispenser, shake it up, and then pour the coffee. It looks remarkably effective! Infusion is achieved through N2 gas cartridges, also called "chargers", or, very cleverly, compressed atmospheric air. I actually find the use of atmospheric air extremely clever! Atmospheric air is comprised of something like 78% nitrogen along with other gases like oxygen and argon. In a sense, atmospheric air is nitrogen! Although I've heard that oxygen can have an effect on the coffee flavor. I do not know as I've not tried or compared with NitroPress!
 
 What I do not personally like about NitroPress is that the dispenser can only hold 16 oz of coffee. You spend 12-24 hours brewing cold brew coffee for the volume of one travel mug. The gas cartridge version also requires you to periodically buy more N2 chargers. I will discuss this later in a dedicated subsection.
 
@@ -166,12 +166,22 @@ I am only familiar with barbed outlets. The way it works is you buy beverage-gra
 
 **NOTE**: Make sure to purchase the same diameter tubing for the barbed outlet on your regulator!
 
+<img src="examples/exampleballlockside.jpg" alt="Example ball lock connector (side)" style="width:500px;"><img src="examples/exampleballlockfront.jpg" alt="Example ball lock connector (front)" style="width:500px;">
+
+**FIGURE**: Ball lock connector up close.
+
+<img src="examples/exampleballlockandreliefvalve.jpg" alt="Example ball lock posts and relief valve" style="width:500px;">
+
+**FIGURE**: Ball lock posts and relief valve. Red is for nitrogren gas while orange is for liquid. The contraption with the keychain ring is the _relief valve_.
+
 ## Ball Lock Connectors
 In the sea of proprietary nitro coffee makers out there, there's at least some standard in the form of "ball lock" and "pin lock" connectors (and I guess CG580). These beverage connectors are apparently largely obsolete and have been replaced by sankey kegs/connectors in commercial settings. Having watched some videos of keg hobbyists opening and cleaning their sankey kegs, I understand why ball lock and pin lock are popular among home brewers. For brevity, it is relatively difficult to open a sankey keg compared to many ball lock/pin lock keg offerings on the market.
 
 I started with and am most familiar with ball lock connectors. In my opinion, you should pick ball lock connections as there seem to be more offerings on the home brewing market for ball lock. When you buy tubing, you should also buy a ball lock connector with matching barbed outlet. For example, I have a ball lock connector made by a company called CMB. But there are many options out there!
 
 <img src="examples/examplekeg.jpg" alt="Example ball lock keg in a refrigerator" style="width:500px;">
+
+**FIGURE**: Example of nitro-cold brew coffee keg in use.
 
 ## Kegs
 Since I use French press coffee makers, I chose to pick a small 2L keg. That sounds large, like the 2L soda bottles from the grocery store! But actually, it's more like the size of a 1 gallon milk jug. It fits comfortably in most refrigerators. Two liters is about the volume of two 8-cup French presses! Put another way, that's about 3-4 travel mugs worth of coffee. Each additional liter will be an additional 8-cup French press coffee maker you'll have to store in your refrigerator! Keep space in mind! A lot of vendors sell very large kegs in the gallons of capacity! For example, a 3 gallon keg is about 11 liters! It's just not practical to fill your refrigerator with 11 French presses. Maybe a 3 gallon keg won't even fit! You'd have to use something like the filter bags that GrowlerWerks sells to brew your coffee! I have personally not tried filter bags yet.
@@ -184,6 +194,10 @@ Also note the keg's connector (if it has one). It could be ball lock, pin lock, 
 I have a KegLand mini keg that uses a seperate top for the gas and liquid lines. The top simply screws onto the keg. I guess these tops are also called "taps" or "lids" and they provide the ball lock connectors. If you pick a keg that requires a seperate tap/lid, you also need to ensure the tap/lid supports the desired pressure. My tap/lid has a relief valve with a maximum pressure of 35 PSI which is on the lower end of the _desirable_ 30-45 PSI nitro-cold brew coffee range.
 
 **NOTE**: Fancier-looking taps/lids may not actually support higher pressures. You need to actually look at the technical details of the product!
+
+<img src="examples/examplediptube.jpg" alt="Example ball lock tap/lid with with dip tube visible." style="width:500px;">
+
+**FIGURE**: Example tap/lid with ball lock posts, relief valve and dip tube visible. The red ball lock post is for nitrogen gas while the orange ball lock post is for liquid.
 
 ### Gas Line, Liquid Line, Relief Valve and Dip Tube
 The typical home brew kegs and/or taps/lids have 2 connectors and a relief valve. One connector (e.g. ball lock) is for the nitrogen gas line (to pressurize the keg) and the other connector is for serving the liquid. There is also a relief valve to allow excess pressure to vent from the keg for safety reasons! It's also useful for deliberately venting pressure when maintaining/cleaning or re-filling the keg. The connectors generally lead to the top of the keg which is useful for pressurizing the keg but renders serving liquid impossible itself. Hence, there is generally a dip tube (kinda like a soft drink straw) that connects the liquid connector to the bottom of the keg. The dip tube is generally provided in excess lengths by the vendor. **You** have to trim the dip tube so that it just reaches the bottom of the keg. 
@@ -223,6 +237,10 @@ Which is larger for lower temperature (T) and also higher pressure (p).
 
 You may be a bit puzzled! We did not actually compute any numbers! That's partly because we don't know nitrogen's soluability in coffee. And we also don't need numbers in Henry's law or Van 't Hoff equation to understand that lower temperature and higher pressure leads to more absorbed nitrogen in coffee.
 
+<img src="examples/examplefaucet.jpg" alt="Example ball lock faucet detached from keg." style="width:500px;">
+
+**FIGURE**: This is an example ball lock faucet detached from the keg. The little silver lever is for _flow control_ while the big black handle is for serving liquid.
+
 ## Faucets
 Faucets are available for ball lock or pin lock connectors. You literally just plug and play! When buying a faucet, I recommend you consider these factors:
 
@@ -241,6 +259,10 @@ Flow control is a nice feature to have particularly because you pressurize the k
 You might find the last factor (5) confusing. I have observed that some faucets on the market do not close themselves. That means you turn them on and they stay on until you turn them off. Some people are fine with that! These faucets are like the taps you see at a bar. They have a little handle that you pull/push back and forth. My concern with factor (5) is that I may accidentally push the handle "on" and cause a mess in my refrigerator. Although, with flow control, that is at least mitigated! I have a Nukatap faucet that can be augmented with an extra spring so that the tap turns off by itself. That also means I need to hold the tap open to serve myself. It's mildly annoying, but at least it's robust to me causing a mess in the refrigerator by accident!
 
 **NOTE**: You may have to buy a self-closing spring separately if you want that feature.
+
+<img src="examples/examplestoutspoutside.jpg" alt="Example stout spout with visible optional restrictor discs" style="width:500px;"><img src="examples/examplestoutspoutrestrictordisc.jpg" alt="Example stout spout with restrictor disc inside" style="width:500px;">
+
+**FIGURE**: This is an example of a stout spout from the side and with visibly-installed restrictor disc. Optional restrictor discs are visible in the background.
 
 ### Stout Spouts and Restrictor Discs
 For nitro-cold brew coffee, you **will** want a stout spout. It is part of the nitro-cold brew coffee magic. I do not completely understand it, but the stout spout's design causes dissolved nitrogen to become bubbly/foamy in your served coffee! The way it achieves this is with a restrictor disc. The disc sits inside of stout-spout and has tiny holes for which the liquid passes through. The tiny holes can be on the order 1/10 of a mm. Think 0.3-0.7 mm holes. That's why I strongly recommend a faucet that _looks_ like it can deliver a good volume of liquid at a time. Because those tiny holes will restrict that flow down quite a lot! And in the case of my Nukatap mini faucets, that reduced the flow to just drips making it impractical to serve nitro-cold brew coffee.
