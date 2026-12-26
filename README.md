@@ -40,7 +40,7 @@ That's a lot of coffee, right!? That seems to be a downside to cold brew extract
 I have read that 12-24 hours is recommended for extraction time. I have tried 12 hour extracted cold brew coffee and 24 hour extract cold brew coffee and they taste pretty similar (to me anyway!). You might find 24 hour extraction more practical for the daily grind! It only slightly modifies a hot coffee routine! What I did was prepare cold brew coffee the morning before. Next morning, I would pour the cold brew coffee into my travel mug for my work commute and then prepare more cold brew coffee for the next morning. And repeat! Compare this to preparing hot coffee each morning. Instead of prepare then pour, it's pour then prepare.
 
 ## Preparing the Cold Brew Coffee
-So after you grind the coffee, put the coffee grounds in the French press. Pour some cold water (say half way) and stir the coffee grounds up. I doubt stirring makes a difference in extraction but it at least gets all the coffee submerged making it easier to put the plunger on. Do __NOT__ press the French press plunger. Put the unplunged French press in your refrigerator for 12-24 hours.
+So after you grind the coffee, put the coffee grounds in the French press. Pour some cold water (say half way) and stir the coffee grounds up. Then fill the French press up to nearly its spout with water. I doubt stirring makes a difference in extraction but it at least gets all the coffee submerged making it easier to put the plunger on. Do __NOT__ press the French press plunger. Put the unplunged French press in your refrigerator for 12-24 hours.
 
 ## Serving
 Take the French press out of the refrigerator and press the plunger down and pour yourself some coffee!
